@@ -53,7 +53,7 @@ dotnet bin/Release/net10.0/PasswordGenerator.dll
 ## Структура проекта
 
 ```text
-PasswordGenerator/
+./
 ├── Program.cs
 ├── PasswordGenerator.csproj
 ├── PasswordGenerator.sln
