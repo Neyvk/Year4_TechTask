@@ -79,7 +79,6 @@ PasswordGenerator/
 | Руководство пользователя | [Руководство](docs/Руководство_пользователя.docx) |
 | Диаграммы | [Mermaid-диаграммы](docs/diagrams.md) |
 | Исходники и PNG диаграмм | [docs/diagrams](docs/diagrams/) |
-| Полная страница документации | [docs/README.md](docs/README.md) |
 
 ## Лицензия
 
